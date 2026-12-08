@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | Farley's Pet Shop</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body class="checkout-page">
+    <header class="checkout-header">
+        <a href="dashboard.html" class="checkout-logo">
+            Farley's 🐾
+        </a>
+        <a href="dashboard.html" class="back-to-shop">
+            ← Back to Shop
+        </a>
+    </header>
+    <main class="checkout-main">
+
+        <section class="checkout-intro">
+            <h1>Complete Your Order</h1>
+            <p>Almost there! Let's get everything ready for your pets.</p>
+        </section>
+
+        <div class="checkout-layout">
+            <section class="checkout-details">
+                <section class="checkout-section" id="address-section">
+                    <h2>1. Billing Address</h2>
+                    <div id="address-list"></div>
+                    <button
+                        type="button"
+                        id="show-address-form"
+                        class="secondary-button"
+                    >
+                        + Add New Address
+                    </button>
+
+                    <form id="address-form" hidden>
+                        <div class="form-group">
+                            <label for="street">Street</label>
+                            <input type="text" id="street" name="street" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="city">City</label>
+                            <input type="text" id="city" name="city" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="state">State / Province</label>
+                            <input type="text" id="state" name="state">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="country">Country</label>
+                            <input type="text" id="country" name="country" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="postal-code">Postal Code</label>
+                            <input
+                                type="text"
+                                id="postal-code"
+                                name="postal_code"
+                            >
+                        </div>
+                        <button type="submit" class="primary-button">
+                            Save Address
+                        </button>
+                    </form>
+                </section>
+
+                <section class="checkout-section">
+                    <h2>2. Payment Method</h2>
+                    <div class="payment-options">
+                        <label>
+                            <input
+                                type="radio"
+                                name="payment_method"
+                                value="cash"
+                                required
+                            >
+                            Cash
+                        </label>
+
+                        <label>
+                            <input
+                                type="radio"
+                                name="payment_method"
+                                value="bank_transfer"
+                            >
+                            Bank Transfer
+                        </label>
+
+                        <label>
+                            <input
+                                type="radio"
+                                name="payment_method"
+                                value="paypal"
+                            >
+                            PayPal
+                        </label>
+                    </div>
+                </section>
+
+            </section>
+            <aside class="checkout-summary">
+                <h2>Order Summary</h2>
+                <div id="checkout-cart-items"></div>
+
+                <div class="checkout-total">
+                    <span>Total</span>
+                    <strong id="checkout-total">$0.00</strong>
+                </div>
+
+                <button
+                    type="button"
+                    id="place-order-button"
+                    class="primary-button"
+                >
+                    Place Order
+                </button>
+
+                <p id="checkout-message" role="status"></p>
+            </aside>
+        </div>
+
+        <section id="invoice-confirmation" hidden>
+        </section>
+
+    </main>
+
+    <script type="module" src="js/pages/checkout.js"></script>
+
+</body>
+</html>

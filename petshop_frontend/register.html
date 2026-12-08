@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Join Farley's | Create Account</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/auth.css">
+
+    <script type="module" src="js/pages/register.js"></script>
+</head>
+
+<body class="auth-page">
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="brand" href="index.html">
+                <span class="brand-icon" aria-hidden="true">🐾</span>
+                <span>Farley's<span class="brand-accent">.</span></span>
+            </a>
+
+            <a class="button button-secondary" href="login.html">
+                Already a member? Log in
+            </a>
+        </nav>
+    </header>
+
+    <main class="auth-layout">
+        <section class="auth-card">
+            <a class="back-link" href="index.html">← Back to home</a>
+
+            <p class="eyebrow">WELCOME TO THE PACK</p>
+            <h1>Create your account</h1>
+            <p class="auth-description">
+                Join Farley's and make shopping for your best friend simpler.
+            </p>
+
+            <div id="formMessage" class="form-message"
+                role="alert" aria-live="polite" hidden></div>
+
+            <form id="registerForm" novalidate>
+                <div class="form-field">
+                    <label for="username">Username</label>
+                    <input
+                        id="username"
+                        name="username"
+                        type="text"
+                        autocomplete="username"
+                        minlength="3"
+                        maxlength="30"
+                        required
+                        placeholder="Choose a username"
+                    >
+                    <small>3–30 letters, numbers, or underscores.</small>
+                </div>
+
+                <div class="form-field">
+                    <label for="email">Email address</label>
+                    <input
+                        id="email"
+                        name="email"
+                        type="email"
+                        autocomplete="email"
+                        required
+                        placeholder="you@example.com"
+                    >
+                </div>
+
+                <div class="form-field">
+                    <label for="password">Password</label>
+                    <input
+                        id="password"
+                        name="password"
+                        type="password"
+                        autocomplete="new-password"
+                        minlength="8"
+                        required
+                        placeholder="At least 8 characters"
+                    >
+                    <small>Use at least 8 characters, including a letter and a number.</small>
+                </div>
+
+                <button class="button button-primary auth-submit"
+                        id="registerButton" type="submit">
+                    Create my account
+                </button>
+            </form>
+
+            <p class="auth-switch">
+                Already part of the pack?
+                <a href="login.html">Log in here</a>.
+            </p>
+        </section>
+
+        <aside class="auth-aside">
+        <div class="auth-art">
+            <div class="auth-art-circle"></div>
+            <img
+                src="assets/images/mika.webp"
+                alt="Mika, one of the beloved dogs of Farley's"
+                class="auth-dog"
+            >
+        </div>
+
+            <p class="eyebrow">LIFE IS BETTER WITH PETS</p>
+            <h2>Good things start with a little love.</h2>
+            <p>
+                Your pet's next favorite find is just around the corner.
+            </p>
+        </aside>
+    </main>
+</body>
+</html>
