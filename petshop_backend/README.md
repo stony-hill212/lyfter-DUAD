@@ -1,5 +1,3 @@
-Absolutely, Skip. If this is going on GitHub as a portfolio project, I'd make it read a little more like a production-ready backend rather than a class assignment. The goal is to communicate professionalism, architecture choices, and technical scope at a glance.
-
 Pet Shop Backend API
 
 A production-oriented backend API for a pet shop e-commerce platform built with Flask, SQLAlchemy, PostgreSQL, JWT authentication (RS256), Redis caching, and comprehensive automated testing.
