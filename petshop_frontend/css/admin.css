@@ -1,0 +1,178 @@
+.admin-page {
+    min-height: 100vh;
+    background: #f7f5ef;
+    color: #263e38;
+}
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    padding: 1.5rem 5%;
+    background: #263e38;
+    color: #f7f5ef;
+}
+.admin-brand h1 {
+    margin: 0;
+    font-size: 1.8rem;
+}
+.admin-brand p {
+    margin: 0.3rem 0 0;
+    color: #d9c99a;
+    font-size: 0.9rem;
+}
+.admin-nav {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+.admin-nav a {
+    color: #f7f5ef;
+    text-decoration: none;
+    font-weight: 600;
+}
+.admin-nav a:hover {color: #d9c99a;}
+.admin-nav button,
+.admin-form-actions button {
+    border: none;
+    border-radius: 8px;
+    padding: 0.75rem 1.2rem;
+    background: #d9c99a;
+    color: #263e38;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+.admin-nav button:hover,
+.admin-form-actions button:hover {
+    background: #cbb77c;
+    transform: translateY(-2px);
+}
+.admin-main {
+    width: min(92%, 1200px);
+    margin: 2.5rem auto;
+}
+.admin-intro {margin-bottom: 2rem;}
+.admin-intro h2 {
+    margin-bottom: 0.5rem;
+    font-weight: 2rem;
+}
+.admin-intro p {color: #687a70;}
+.admin-section {
+    margin-bottom: 2rem;
+    padding: 2rem;
+    border: 1px solid #e5e0d3;
+    border-radius: 14px;
+    background: #fffefa;
+    box-shadow: 0 5px 18px rgba(38, 62, 56, 0.06);
+}
+.admin-section h2 {
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+}
+#productForm {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.2rem;
+}
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.form-group label {font-weight: 600;}
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #d8d6ca;
+    border-radius: 8px;
+    background: #fff;
+    color: #263e38;
+    font: inherit;
+}
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: 2px solid #9baf9f;
+    border-color: #263e38;
+}
+.form-group textarea {resize: vertical;}
+.admin-form-actions {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 0.8rem;
+}
+#cancelEditButton {background: #e6e3d9;}
+#cancelEditButton:hover {background: #d6d2c5;}
+.form-message {
+    grid-column: 1 / -1;
+    margin: 0.5rem 0 0;
+    font-weight: 600;
+}
+.form-message.error {color: #a33c32;}
+.form-message.success {color: #32734b;}
+
+.admin-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+.admin-products-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+.admin-products-table th,
+.admin-products-table td {
+    padding: 1rem;
+    border-bottom: 1px solid #191301;
+}
+.admin-products-table th {
+    background: #263e38;
+    color: #f7f5ef;
+    font-size: 0.9rem;
+}
+.admin-products-table tbody tr:hover {background: #f4f2e9;}
+.admin-products-table td {color: #151514;}
+
+.product-action-button {
+    margin: 0.2rem;
+    padding: 0.5rem 0.8rem;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.edit-product-button {
+    background: #e4d7aa;
+    color: #263e38;
+}
+.delete-product-button {
+    background: #f0d6d2;
+    color: #8b3029;
+}
+
+@media (max-width: 700px) {
+    .admin-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .admin-nav {flex-wrap: wrap;}
+    #productForm {grid-template-columns: 1fr;}
+    .admin-section {padding: 1.2rem;}
+    .admin-intro h2 {font-size: 1.6rem;}
+    .admin-products-table th,
+    .admin-products-table td {
+        padding: 0.7rem;
+        font-size: 0.85rem;
+    } 
+}
+
+.delete-product-button {
+    background-color: #8b3029;
+    color: #ffffff;
+}
+.delete-product-button:hover {background-color: #681d1d;}
+.product-action-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

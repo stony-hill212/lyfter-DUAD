@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Farley's Pet Shop — quality products and everyday essentials for your best friends."
+    >
+
+    <title>Farley's Pet Shop | Home</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <script type="module" src="js/pages/index.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="brand" href="index.html" aria-label="Farley's Pet Shop home">
+                <span class="brand-icon" aria-hidden="true">🐾</span>
+                <span>Farley's<span class="brand-accent">.</span></span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="navLinks"
+            >
+                ☰
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#about">About us</a>
+                <a href="#benefits">Why Farley's?</a>
+                <a class="nav-login" href="login.html">Log in</a>
+                <a class="button button-primary nav-register" href="register.html">
+                    Join the pack
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="about">
+            <div class="hero-content">
+                <p class="eyebrow">GOOD PETS. GREAT PEOPLE.</p>
+
+                <h1>
+                    Their world is better
+                    <span>with you.</span>
+                </h1>
+
+                <p class="hero-description">
+                    From everyday essentials to little things that
+                    make tails wag, Farley's is here to help you
+                    give your best friend the life they deserve.
+                </p>
+
+                <div class="hero-actions">
+                    <a class="button button-primary" href="register.html">
+                        Join the Farley's family
+                    </a>
+
+                    <a class="button button-secondary" href="login.html">
+                        Welcome back
+                    </a>
+                </div>
+
+                <div class="hero-note">
+                    <span aria-hidden="true">♥️</span>
+                    Made for the ones who make life better.
+                </div>
+            </div>
+
+            <div class="hero-visual" aria-label="Pet shop illustration">
+                <div class="visual-circle circle-back"></div>
+
+                <div class="pet-illustration">
+                    <img
+                        src="assets/images/skipp.webp"
+                        alt="Skippy Segura"
+                        class="pet-image"
+                    >
+                </div>
+
+                <div class="floating-card card-top">
+                    <span aria-hidden="true">🐾</span>
+                    <span>Happy pets, happy homes</span>
+                </div>
+
+                <div class="floating-card card-bottom">
+                    <span aria-hidden="true">💚</span>
+                    <span>Made with love</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="benefits section-container" id="benefits">
+            <div class="section-heading">
+                <p class="eyebrow">MORE THAN A PET SHOP</p>
+                <h2>Because they're family.</h2>
+                <p>
+                    Everything we do starts with the bond you share
+                    with your four-legged companions.
+                </p>
+            </div>
+
+            <div class="benefit-grid">
+                <article class="benefit-card">
+                    <span class="benefit-icon" aria-hidden="true">🦴</span>
+                    <h3>Everyday essentials</h3>
+                    <p>
+                        Find the products your pets need to thrive,
+                        play, and feel at home.
+                    </p>
+                </article>
+
+                <article class="benefit-card">
+                    <span class="benefit-icon" aria-hidden="true">🐶</span>
+                    <h3>Care that matters</h3>
+                    <p>
+                        Discover thoughtful choices for the companions
+                        who count on you every day.
+                    </p>
+                </article>
+
+                <article class="benefit-card">
+                    <span class="benefit-icon" aria-hidden="true">💚</span>
+                    <h3>Simple shopping</h3>
+                    <p>
+                        Explore our catalog and keep your pet's
+                        essentials organized in one place.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="join-banner">
+            <div>
+                <p class="eyebrow">YOUR PACK STARTS HERE</p>
+                <h2>Ready to make their day?</h2>
+                <p>Create your account and discover Farley's.</p>
+            </div>
+
+            <a class="button button-light" href="register.html">
+                Get started
+            </a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="index.html">
+            <span aria-hidden="true">🐾</span>
+            Farley's Pet Shop
+        </a>
+
+        <p>
+            Made for pets. Built with love.
+            © <span id="currentYear"></span> Farley's.
+        </p>
+    </footer>
+</body>
+</html>

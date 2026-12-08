@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Log In | Farley's Pet Shop</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/auth.css">
+
+    <script type="module" src="js/pages/login.js"></script>
+</head>
+
+<body class="auth-page">
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="brand" href="index.html">
+                <span class="brand-icon" aria-hidden="true">🐾</span>
+                <span>Farley's<span class="brand-accent">.</span></span>
+            </a>
+
+            <a class="button button-secondary" href="register.html">
+                Create an account
+            </a>
+        </nav>
+    </header>
+
+    <main class="auth-layout">
+        <section class="auth-card">
+            <a class="back-link" href="index.html">← Back to home</a>
+
+            <p class="eyebrow">WELCOME BACK</p>
+            <h1>Good to see you again.</h1>
+            <p class="auth-description">
+                Log in to continue caring for the ones you love.
+            </p>
+
+            <div id="formMessage" class="form-message"
+                role="alert" aria-live="polite" hidden></div>
+
+            <form id="loginForm" novalidate>
+                <div class="form-field">
+                    <label for="email">Email address</label>
+                    <input
+                        id="email"
+                        name="email"
+                        type="email"
+                        autocomplete="email"
+                        required
+                        placeholder="you@example.com"
+                    >
+                </div>
+
+                <div class="form-field">
+                    <label for="password">Password</label>
+                    <input
+                        id="password"
+                        name="password"
+                        type="password"
+                        autocomplete="current-password"
+                        required
+                        placeholder="Enter your password"
+                    >
+                </div>
+
+                <button class="button button-primary auth-submit"
+                        id="loginButton" type="submit">
+                    Log in
+                </button>
+            </form>
+
+            <p class="auth-switch">
+                New to Farley's?
+                <a href="register.html">Create your account</a>.
+            </p>
+        </section>
+
+        <aside class="auth-aside">
+        <div class="auth-art">
+            <div class="auth-art-circle"></div>
+            <img
+                src="assets/images/mika.webp"
+                alt="Mika, one of the beloved dogs of Farley's"
+                class="auth-dog"
+            >
+        </div>
+
+            <p class="eyebrow">THE PACK MISSED YOU</p>
+            <h2>Your next great find awaits.</h2>
+            <p>
+                Sign in to get back to your Farley's experience.
+            </p>
+        </aside>
+    </main>
+</body>
+</html>

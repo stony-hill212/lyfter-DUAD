@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Dashboard | Farley's Pet Shop</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+
+    <script type="module" src="js/pages/dashboard.js"></script>
+</head>
+
+<body class="dashboard-page">
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="brand" href="index.html">
+                <span class="brand-icon" aria-hidden="true">🐾</span>
+                <span>Farley's<span class="brand-accent">.</span></span>
+            </a>
+
+            <div class="dashboard-nav">
+                <a href="#products">Shop</a>
+                <a href="#cart">My cart</a>
+                <button id="logoutButton"
+                        class="button button-secondary"
+                        type="button">
+                    Log out
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="dashboard-main">
+        <section class="welcome-section">
+            <p class="eyebrow">WELCOME TO YOUR PACK</p>
+            <h1>Everything they need, all in one place.</h1>
+            <p>
+                Discover something special for the pets you love.
+            </p>
+        </section>
+
+        <section class="dog-banners" aria-label="Shop by family member">
+            <article class="dog-banner dog-banner-skip">
+                <button class="dog-banner-trigger"
+                        type="button"
+                        data-dog-filter="skip"
+                        aria-label="Shop Skip's favorites">
+                    <img src="assets/images/skipp.webp"
+                        alt="Skip"
+                        class="dog-banner-image">
+                    <div class="dog-banner-copy">
+                        <p class="eyebrow">THE ORIGINAL GOOD BOY</p>
+                        <h2>Meet Skip</h2>
+                        <span>Shop his favorites</span>
+                    </div>
+                </button>
+            </article>
+
+            <article class="dog-banner dog-banner-mika">
+                <button class="dog-banner-trigger"
+                        type="button"
+                        data-dog-filter="mika"
+                        aria-label="Shop Mika's favorites">
+                    <img src="assets/images/mika.webp"
+                        alt="Mika"
+                        class="dog-banner-image">
+                    <div class="dog-banner-copy">
+                        <p class="eyebrow">A LITTLE LOVE</p>
+                        <h2>Meet Mika</h2>
+                        <span>Shop her favorites</span>
+                    </div>
+                </button>
+            </article>
+
+            <article class="dog-banner dog-banner-family">
+                <button class="dog-banner-trigger"
+                        type="button"
+                        data-dog-filter="carlos"
+                        aria-label="Shop Carlos' favorites">
+                    <img src="assets/images/carlos.webp"
+                        alt="Carlos"
+                        class="dog-banner-image">
+                    <div class="dog-banner-copy">
+                        <p class="eyebrow">THE CAT DEPARTMENT</p>
+                        <h2>Meet Carlos</h2>
+                        <span>Shop his favorites</span>
+                    </div>
+                </button>
+            </article>
+        </section>
+
+        <section id="products" class="catalog-section">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">THE GOOD STUFF</p>
+                    <h2 id="productHeading">Shop the essentials</h2>
+                </div>
+                <div class="catalog-actions">
+                    <button id="showAllProducts"
+                            class="button button-secondary"
+                            type="button"
+                            hidden>
+                        Show all products
+                    </button>
+                    <button id="refreshProducts"
+                            class="button button-secondary"
+                            type="button">
+                        Refresh products
+                    </button>
+                </div>
+            </div>
+
+            <p id="productMessage"
+                class="form-message"
+                role="status"
+                aria-live="polite"
+                hidden></p>
+
+            <div id="catalogSearch" class="catalog-search">
+                <label for="productSearch" class="visually-hidden">
+                    Search products
+                </label>
+                <div class="catalog-search-field">
+                    <span class="search-icon" aria-hidden="true">⌕</span>
+                    <input
+                        type="search"
+                        id="productSearch"
+                        placeholder="Search by product name or description..."
+                        autocomplete="off"
+                    >
+                    <button
+                        type="button"
+                        id="clearProductSearch"
+                        class="clear-search-button"
+                        aria-label="Clear product search" 
+                        hidden
+                    >
+                        x
+                    </button>
+                </div>
+                <p class="search-hint">
+                    Find something special for your furry (or not-so-furry) friend!
+                </p>
+            </div>
+
+            <div id="productGrid" class="product-grid"
+                aria-live="polite"></div>
+                <div class="catalog-pagination" id="catalogPagination">
+                    <button
+                        type="button"
+                        id="previousPage"
+                        class="pagination-button"
+                    >
+                        ← Previous
+                    </button>
+                    <span id="pageIndicator" aria-live="polite">
+                        Page 1 of 1
+                    </span>
+                    <button
+                        type="button"
+                        id="nextPage"
+                        class="pagination-button"
+                    >
+                        Next →
+                    </button>
+            </div>
+        </section>
+
+        <section id="productDetails"
+                class="product-details-section"
+                aria-labelledby="detailsTitle"
+                hidden>
+
+            <div class="details-topbar">
+                <button id="backToProducts"
+                        class="button button-secondary"
+                        type="button">
+                    ← Back to products
+                </button>
+
+                <div class="product-navigation">
+                    <button id="previousProduct"
+                            class="details-arrow"
+                            type="button"
+                            aria-label="Previous product">
+                        &#8592;
+                    </button>
+
+                    <button id="nextProduct"
+                            class="details-arrow"
+                            type="button"
+                            aria-label="Next product">
+                        &#8594;
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-details-layout">
+                <div class="product-gallery">
+                    <div class="main-image-container">
+                        <button id="previousImage"
+                                class="gallery-arrow gallery-arrow-previous"
+                                type="button"
+                                aria-label="Previous product image">
+                            &#10094;
+                        </button>
+
+                        <img id="detailsMainImage"
+                            class="details-main-image"
+                            src=""
+                            alt="Product image">
+
+                        <button id="nextImage"
+                                class="gallery-arrow gallery-arrow-next"
+                                type="button"
+                                aria-label="Next product image">
+                            &#10095;
+                        </button>
+                    </div>
+
+                    <div id="productThumbnails"
+                        class="product-thumbnails"
+                        aria-label="Product images">
+                    </div>
+                </div>
+
+                <div class="product-details-info">
+                    <p class="eyebrow">PRODUCT DETAILS</p>
+                    <h2 id="detailsTitle">Product title</h2>
+
+                    <p id="detailsDescription"
+                        class="product-details-description">
+                    </p>
+
+                    <p id="detailsPrice"
+                        class="product-price">
+                    </p>
+
+                    <p id="detailsStock"
+                        class="product-stock">
+                    </p>
+
+                    <button id="detailsAddToCart"
+                            class="button button-primary"
+                            type="button">
+                        Add to cart
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="cart" class="cart-section">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">YOUR PICKS</p>
+                    <h2>My cart</h2>
+                </div>
+            </div>
+
+            <p id="cartMessage"
+                class="form-message"
+                role="status"
+                aria-live="polite"
+                hidden></p>
+
+            <div id="cartItems" class="cart-items"></div>
+
+            <div class="cart-total">
+                <span>Cart total</span>
+                <strong id="cartTotal">₡0.00</strong>
+            </div>
+            <button
+                type="button"
+                id="checkout-button"
+                class="button button-primary checkout-button"
+                disabled
+            >
+                Proceed to checkout
+                <span aria-hidden="true">→</span>
+            </button>
+
+        </section>
+    </main>
+</body>
+</html>

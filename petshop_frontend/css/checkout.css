@@ -1,0 +1,307 @@
+.checkout-page {
+    min-height: 100vh;
+    background: #f7f5ef;
+    color: #263e38;
+}
+
+.checkout-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem 6%;
+    background: #263e38;
+    color: #fff;
+}
+.checkout-logo {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+.back-to-shop {color: #f2d49b}
+
+.checkout-main {
+    width: min(1100px, 90%);
+    margin: 3rem auto;
+}
+.checkout-intro {margin-bottom: 2rem;}
+.checkout-intro h1 {
+    margin-bottom: 0.5rem;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+.checkout-intro p {
+    color: #687a72;
+    line-height: 1.6;
+}
+.checkout-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(280px, 1fr);
+    gap: 2rem;
+    align-items: start;
+}
+
+.checkout-details {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+.checkout-section,
+.checkout-summary,
+#invoice-confirmation {
+    padding: 1.75rem;
+    background: #fff;
+    border: 1px solid #e7e4d9;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(38, 62, 56, 0.5);
+}
+.checkout-section h2,
+.checkout-summary h2 {
+    margin: 0 0 1.25rem;
+    font-size: 1.25rem;
+}
+
+#address-form {
+    display: grid;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+#address-form[hidden] {display: none;}
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+.form-group label {
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+.form-group input {
+    width: 100%;
+    padding: 0.8rem 0.9rem;
+    border: 1px solid #d9ded7;
+    border-radius: 8px;
+    background: #fcfcf9;
+    color: #263e38;
+    font: inherit;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.form-group input:focus {
+    outline: none;
+    border-color: #527b68;
+    box-shadow: 0 0 0 3px rgba(82, 123, 104, 0.12);
+}
+
+.primary-button,
+.secondary-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.85rem 1.2rem;
+    border: none;
+    border-radius: 9px;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s ease,
+                background 0.2s ease,
+                box-shadow 0.2s ease;
+}
+.primary-button {
+    background: #315747;
+    color: #fff;
+}
+.primary-button:hover:not(:disabled) {
+    background: #244536;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(38, 62, 56, 0.15);
+}
+.secondary-button {
+    margin-top: 1rem;
+    background: #f2ead9;
+    color: #315747;
+}
+.secondary-button:hover {
+    background: #e9dcc1;
+    transform: translateY(-2px);
+}
+.primary-button:disabled,
+.secondary-button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.payment-options {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+.payment-options label {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    padding: 0.9rem;
+    border: 1px solid #e4e7df;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: border-color 0.2s ease, background 0.2s ease;
+}
+.payment-options label:hover {
+    border-color: #527b68;
+    background: #f8faf6;
+}
+.payment-options input {accent-color: #315747;}
+
+.checkout-summary {
+    position: sticky;
+    top: 1.5rem;
+}
+.checkout-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid #ecebe5;
+}
+.checkout-item h3 {
+    margin: 0 0 0.35rem;
+    font-size: 0.95rem;
+}
+.checkout-item p {
+    margin: 0;
+    color: #718078;
+    font-size: 0.85rem;
+}
+.checkout-item strong {
+    white-space: nowrap;
+    font-size: 0.9rem;
+}
+.checkout-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 2px solid #e7e4d9;
+    font-size: 1.1rem;
+}
+.checkout-total strong {
+    color: #315747;
+    font-size: 1.3rem;
+}
+.checkout-summary > .primary-button {
+    width: 100%;
+    margin-top: 1.5rem;
+}
+
+#checkout-message {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+.form-message.error {color: #b44343;}
+.form-message.success {color: #34734d;}
+.empty-state {
+    padding: 1rem;
+    color: #718078;
+    text-align: center;
+    line-height: 1.6;
+}
+
+@media (max-width: 760px) {
+    .checkout-layout {grid-template-columns: 1fr;}
+    .checkout-summary {position: static;}
+    .checkout-main {
+        width: min(94%, 600px);
+        margin: 2rem auto;
+    }
+}
+@media (max-width: 480px) {
+    .checkout-header {padding: 1rem 5%;}
+    .checkout-logo {font-size: 1.2rem;}
+    .back-to-shop {font-size: 0.85rem;}
+    .checkout-section,
+    .checkout-summary {
+        padding: 1.2rem;
+        border-radius: 12px;
+    }
+    .checkout-intro {margin-bottom: 1.5rem;}
+}
+
+#address-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+.address-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.8rem;
+    padding: 1rem;
+    border: 1px solid #e4e7df;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: border-color 0.2s ease, background 0.2s ease;
+}
+.address-option:hover {
+    border-color: #527b68;
+    background: #f8faf6;
+}
+.address-option input {
+    margin-top: 0.25rem;
+    accent-color: #315747;
+}
+.address-option strong {
+    display: block;
+    margin-bottom: 0.3rem;
+}
+.address-option p {
+    margin: 0;
+    color: #718078;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+#invoice-confirmation {
+    max-width: 750px;
+    margin: 2rem auto;
+    padding: 2.5rem;
+}
+#invoice-confirmation h2 {
+    color: #315747;
+    font-size: 1.8rem;
+    margin-bottom: 0.7rem;
+}
+#invoice-confirmation > p {
+    color: #687a72;
+    line-height: 1.6;
+}
+#invoice-confirmation > h3:first-of-type {
+    margin: 1.5rem 0;
+    padding: 1rem;
+    background: #f7f5ef;
+    border-radius: 9px;
+    color: #315747;
+    letter-spacing: 0.05rem;
+}
+.invoice-details {
+    padding: 1rem 0;
+    border-top: 1px solid #e7e4d9;
+    border-bottom: 1px solid #e7e4d9;
+}
+.invoice-details p {
+    color: #687a72;
+    margin: 0.6rem 0;
+}
+#invoice-confirmation > h3:not(:first-of-type) {margin-top: 1.5rem;}
+.invoice-total {
+    margin: 1.5rem 0;
+    padding-top: 1rem;
+    border-top: 2px solid #e7e4d9;
+    color: #315747 !important;
+    font-size: 1.4rem;
+    font-weight: 800;
+}
+#invoice-confirmation .primary-button {text-decoration: none;}
