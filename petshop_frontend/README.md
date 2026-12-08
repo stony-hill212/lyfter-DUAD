@@ -67,7 +67,9 @@ frontend/
 │ ├── api/
 │ │ ├── apiClient.js
 │ │ ├── productApi.js
-│ │ └── ...
+│ │ └── addressApi.js
+| | |___cartApi.js
+| | |__purchaseApi.js
 │ │
 │ ├── services/
 │ │ └── sessionService.js
@@ -76,7 +78,9 @@ frontend/
 │ ├── dashboard.js
 │ ├── checkout.js
 │ ├── admin.js
-│ └── ...
+│ └── index.html
+| |__login.html
+| |__register.js
 │
 └── assets/
 └── images/
